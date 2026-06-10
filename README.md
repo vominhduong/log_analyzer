@@ -1,6 +1,6 @@
 # Log Analyzer
 
-Log Analyzer là một ứng dụng dùng để phân tích file log, trích xuất thông tin quan trọng và hỗ trợ báo cáo nhanh. Dự án phù hợp để xử lý log server, ứng dụng hoặc log truy cập.
+Ứng dụng dùng để phân tích file log, trích xuất thông tin quan trọng và hỗ trợ báo cáo nhanh. Dự án phù hợp để xử lý log server, ứng dụng hoặc log truy cập.
 
 ## Nội dung dự án
 
